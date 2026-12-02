@@ -1,95 +1,95 @@
 {
-  "fetchedAt": "2026-11-30T18:53:59.352Z",
+  "fetchedAt": "2026-12-02T01:54:10.267Z",
   "sourceTried": [
     "https://dbd.tricky.lol/api/shrine",
     "https://dbd-api.herokuapp.com/shrineofsecrets?pretty=false&branch=live"
   ],
   "sourceUsed": "https://dbd.tricky.lol/api/shrine",
   "data": {
-    "id": 620,
+    "id": 621,
     "perks": [
       {
-        "id": "HexBloodFavor",
+        "id": "BloodHound",
         "bloodpoints": 100000,
         "shards": 2000
       },
       {
-        "id": "K34P01",
+        "id": "K26P01",
         "bloodpoints": 100000,
         "shards": 2000
       },
       {
-        "id": "S41P01",
+        "id": "S34P02",
         "bloodpoints": 100000,
         "shards": 2000
       },
       {
-        "id": "S46P02",
+        "id": "SecondWind",
         "bloodpoints": 100000,
         "shards": 2000
       }
     ],
-    "start": 1795532400,
-    "end": 1796137199
+    "start": 1796137200,
+    "end": 1796741999
   },
   "perksWithImages": [
     {
-      "id": "HexBloodFavor",
+      "id": "BloodHound",
       "bloodpoints": 100000,
       "shards": 2000,
-      "name": "Hex: Blood Favor",
-      "description": "When the trial starts, a Dull Totem ignites.<br><br>Whenever a healthy Survivor becomes injured by your basic-attack, Upright Pallets within {Tunable.K21P03.EffectRadius}m of them are blocked for {Tunable.K21P03.BlockDuration}s.",
+      "name": "Bloodhound",
+      "description": "Pools of Blood are brighter and last {Tunable.K02P02.ExtraTrackDuration}s longer.",
       "role": "killer",
-      "character": 268435476,
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Yemen/iconPerks_hexBloodFavor"
+      "character": 268435457,
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/iconPerks_bloodhound"
     },
     {
-      "id": "K34P01",
+      "id": "K26P01",
       "bloodpoints": 100000,
       "shards": 2000,
-      "name": "Hex: Two Can Play",
-      "description": "While this Hex is dull, each time you are blinded or stunned by a Survivor {Tunable.K34P01.StunnedOrBlindedTimesRequired} times, a Dull Totem ignites.<br><br>Whenever you are blinded or stunned by a Survivor you are not carrying, they are blinded for {Tunable.K34P01.BlindedDuration}s.",
+      "name": "Grim Embrace",
+      "description": "Whenever you Hook a Survivor for the first time, earn {Tunable.K26P01.TokensPerUniqueHook} Token.<br><br>When you move {Tunable.K26P01.HookedDistance}m away from the hooked Survivor, all Generators are blocked for {Tunable.K26P01.GeneratorBlockDuration}s.<br><br>When you have {Tunable.K26P01.SurvivorsToBeHooked} Tokens, when you move {Tunable.K26P01.HookedDistance}m away from the hooked Survivor:<ul><li>All Generators are blocked for {Tunable.K26P01.FinalGeneratorBlockDuration}s.</li><li>You see the Obsession's Aura for {Tunable.K26P01.AuraRevealDuration}s.</li></ul>",
       "role": "killer",
-      "character": 268435489,
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Yerkes/iconPerks_twoCanPlay"
+      "character": 268435481,
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Ion/T_iconPerks_grimEmbrace"
     },
     {
-      "id": "S41P01",
+      "id": "S34P02",
       "bloodpoints": 100000,
       "shards": 2000,
-      "name": "Invocation: Weaving Spiders",
-      "description": "While in the Basement next to the circle, use {Input.ActivatableButton1} to invoke. While invoking, other Survivors see your Aura and can join your Invocation.<br><br>When the Invocation is completed:<ul><li>All Generators gain {Tunable.S41P01.GeneratorChargeReduction} permanent charges.</li><li>You become injured.</li><li>You gain {Keyword.Broken}.</li></ul><br><br>Each Invocation can only be completed once per trial.",
+      "name": "Fogwise",
+      "description": "While repairing, whenever you hit a great basic Skill Check, you see the Killer's Aura for {Tunable.S34P02.AuraRevealDuration}s.",
       "role": "survivor",
-      "character": 40,
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Applepie/iconsPerks_InvocationWeavingSpiders"
+      "character": 33,
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Quantum/iconPerks_Fogwise"
     },
     {
-      "id": "S46P02",
+      "id": "SecondWind",
       "bloodpoints": 100000,
       "shards": 2000,
-      "name": "Duty of Care",
-      "description": "While healthy, whenever you take a protection hit, other Survivors within {Tunable.S46P02.MaxDistance}m gain {Tunable.S46P02.Haste%}% {Keyword.Haste} for {Tunable.S46P02.HasteDuration}s.",
+      "name": "Second Wind",
+      "description": "After you heal {Tunable.S18P03.RequiredHealthState} Survivor, while not {Keyword.Broken}, when you are unhooked, you gain {Keyword.Broken}.<br><br>After {Tunable.S18P03.DurationOfHeal}s, if you are not downed, you are instantly healed.",
       "role": "survivor",
-      "character": 45,
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Jerky/T_UI_iconsPerks_DutyOfCare"
+      "character": 18,
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Qatar/iconPerks_secondWind"
     }
   ],
   "images": [
     {
-      "name": "Hex: Blood Favor",
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Yemen/iconPerks_hexBloodFavor"
+      "name": "Bloodhound",
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/iconPerks_bloodhound"
     },
     {
-      "name": "Hex: Two Can Play",
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Yerkes/iconPerks_twoCanPlay"
+      "name": "Grim Embrace",
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Ion/T_iconPerks_grimEmbrace"
     },
     {
-      "name": "Invocation: Weaving Spiders",
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Applepie/iconsPerks_InvocationWeavingSpiders"
+      "name": "Fogwise",
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Quantum/iconPerks_Fogwise"
     },
     {
-      "name": "Duty of Care",
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Jerky/T_UI_iconsPerks_DutyOfCare"
+      "name": "Second Wind",
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Qatar/iconPerks_secondWind"
     }
   ]
 }
