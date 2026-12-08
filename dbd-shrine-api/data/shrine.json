@@ -1,95 +1,95 @@
 {
-  "fetchedAt": "2026-12-07T18:57:34.935Z",
+  "fetchedAt": "2026-12-08T17:59:35.286Z",
   "sourceTried": [
     "https://dbd.tricky.lol/api/shrine",
     "https://dbd-api.herokuapp.com/shrineofsecrets?pretty=false&branch=live"
   ],
   "sourceUsed": "https://dbd.tricky.lol/api/shrine",
   "data": {
-    "id": 621,
+    "id": 622,
     "perks": [
       {
-        "id": "BloodHound",
+        "id": "Agitation",
         "bloodpoints": 100000,
         "shards": 2000
       },
       {
-        "id": "K26P01",
+        "id": "K33P02",
         "bloodpoints": 100000,
         "shards": 2000
       },
       {
-        "id": "S34P02",
+        "id": "S41P02",
         "bloodpoints": 100000,
         "shards": 2000
       },
       {
-        "id": "SecondWind",
+        "id": "S44P03",
         "bloodpoints": 100000,
         "shards": 2000
       }
     ],
-    "start": 1796137200,
-    "end": 1796741999
+    "start": 1796742000,
+    "end": 1797346799
   },
   "perksWithImages": [
     {
-      "id": "BloodHound",
+      "id": "Agitation",
       "bloodpoints": 100000,
       "shards": 2000,
-      "name": "Bloodhound",
-      "description": "Pools of Blood are brighter and last {Tunable.K02P02.ExtraTrackDuration}s longer.",
+      "name": "Agitation",
+      "description": "While carrying a Survivor:<ul><li>You gain {Tunable.K01P03.Haste%}% {Keyword.Haste}.</li><li>Your Terror Radius is {Tunable.K01P03.TerrorRadiusIncreaseSize}m larger.</li></ul>",
       "role": "killer",
-      "character": 268435457,
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/iconPerks_bloodhound"
+      "character": 268435456,
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/iconPerks_agitation"
     },
     {
-      "id": "K26P01",
+      "id": "K33P02",
       "bloodpoints": 100000,
       "shards": 2000,
-      "name": "Grim Embrace",
-      "description": "Whenever you Hook a Survivor for the first time, earn {Tunable.K26P01.TokensPerUniqueHook} Token.<br><br>When you move {Tunable.K26P01.HookedDistance}m away from the hooked Survivor, all Generators are blocked for {Tunable.K26P01.GeneratorBlockDuration}s.<br><br>When you have {Tunable.K26P01.SurvivorsToBeHooked} Tokens, when you move {Tunable.K26P01.HookedDistance}m away from the hooked Survivor:<ul><li>All Generators are blocked for {Tunable.K26P01.FinalGeneratorBlockDuration}s.</li><li>You see the Obsession's Aura for {Tunable.K26P01.AuraRevealDuration}s.</li></ul>",
+      "name": "Rapid Brutality",
+      "description": "Whenever you damage a Survivor with a basic-attack, you gain {Tunable.K33P02.Haste%}% {Keyword.Haste} for {Tunable.K33P02.HasteDuration}s.<br><br>While chasing a Survivor, you cannot gain Bloodlust.",
       "role": "killer",
-      "character": 268435481,
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Ion/T_iconPerks_grimEmbrace"
+      "character": 268435488,
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Wormhole/iconPerks_RapidBrutality"
     },
     {
-      "id": "S34P02",
+      "id": "S41P02",
       "bloodpoints": 100000,
       "shards": 2000,
-      "name": "Fogwise",
-      "description": "While repairing, whenever you hit a great basic Skill Check, you see the Killer's Aura for {Tunable.S34P02.AuraRevealDuration}s.",
+      "name": "Strength in Shadows",
+      "description": "While in the Basement:<ul><li>You can heal yourself, but {Tunable.S41P02.SelfHealSpeed%}% slower.</li><li>Whenever you finish healing, you see the Killer's Aura for {Tunable.S41P02.AuraRevealDuration}s.</li></ul>",
       "role": "survivor",
-      "character": 33,
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Quantum/iconPerks_Fogwise"
+      "character": 40,
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Applepie/iconsPerks_StrengthInShadows"
     },
     {
-      "id": "SecondWind",
+      "id": "S44P03",
       "bloodpoints": 100000,
       "shards": 2000,
-      "name": "Second Wind",
-      "description": "After you heal {Tunable.S18P03.RequiredHealthState} Survivor, while not {Keyword.Broken}, when you are unhooked, you gain {Keyword.Broken}.<br><br>After {Tunable.S18P03.DurationOfHeal}s, if you are not downed, you are instantly healed.",
+      "name": "Moment of Glory",
+      "description": "After you rummage or unlock {Tunable.S44P03.ChestSearchRequired} Chest, while not {Keyword.Broken}, when you become injured, gain {Keyword.Broken}.<br><br>After {Tunable.S44P03.TimeToHeal}s, if you are not downed, you are instantly healed.",
       "role": "survivor",
-      "character": 18,
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Qatar/iconPerks_secondWind"
+      "character": 43,
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Eclair/iconPerks_MomentOfGlory"
     }
   ],
   "images": [
     {
-      "name": "Bloodhound",
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/iconPerks_bloodhound"
+      "name": "Agitation",
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/iconPerks_agitation"
     },
     {
-      "name": "Grim Embrace",
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Ion/T_iconPerks_grimEmbrace"
+      "name": "Rapid Brutality",
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Wormhole/iconPerks_RapidBrutality"
     },
     {
-      "name": "Fogwise",
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Quantum/iconPerks_Fogwise"
+      "name": "Strength in Shadows",
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Applepie/iconsPerks_StrengthInShadows"
     },
     {
-      "name": "Second Wind",
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Qatar/iconPerks_secondWind"
+      "name": "Moment of Glory",
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Eclair/iconPerks_MomentOfGlory"
     }
   ]
 }
