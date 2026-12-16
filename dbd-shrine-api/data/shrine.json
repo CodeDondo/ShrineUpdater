@@ -1,95 +1,95 @@
 {
-  "fetchedAt": "2026-12-15T01:14:43.110Z",
+  "fetchedAt": "2026-12-16T02:08:11.205Z",
   "sourceTried": [
     "https://dbd.tricky.lol/api/shrine",
     "https://dbd-api.herokuapp.com/shrineofsecrets?pretty=false&branch=live"
   ],
   "sourceUsed": "https://dbd.tricky.lol/api/shrine",
   "data": {
-    "id": 622,
+    "id": 623,
     "perks": [
       {
-        "id": "Agitation",
+        "id": "Coulrophobia",
         "bloodpoints": 100000,
         "shards": 2000
       },
       {
-        "id": "K33P02",
+        "id": "K42P02",
         "bloodpoints": 100000,
         "shards": 2000
       },
       {
-        "id": "S41P02",
+        "id": "S30P02",
         "bloodpoints": 100000,
         "shards": 2000
       },
       {
-        "id": "S44P03",
+        "id": "S33P02",
         "bloodpoints": 100000,
         "shards": 2000
       }
     ],
-    "start": 1796742000,
-    "end": 1797346799
+    "start": 1797346800,
+    "end": 1797951599
   },
   "perksWithImages": [
     {
-      "id": "Agitation",
+      "id": "Coulrophobia",
       "bloodpoints": 100000,
       "shards": 2000,
-      "name": "Agitation",
-      "description": "While carrying a Survivor:<ul><li>You gain {Tunable.K01P03.Haste%}% {Keyword.Haste}.</li><li>Your Terror Radius is {Tunable.K01P03.TerrorRadiusIncreaseSize}m larger.</li></ul>",
+      "name": "Coulrophobia",
+      "description": "Survivors within your Terror Radius:<ul><li>Heal {Tunable.K12P02.HealPenalty%}% slower.</li><li>While healing, basic Skill Checks spin {Tunable.K12P02.SkillCheckSpeedIncrease%}% faster.</li></ul>",
       "role": "killer",
-      "character": 268435456,
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/iconPerks_agitation"
+      "character": 268435467,
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Guam/iconPerks_coulrophobia"
     },
     {
-      "id": "K33P02",
+      "id": "K42P02",
       "bloodpoints": 100000,
       "shards": 2000,
-      "name": "Rapid Brutality",
-      "description": "Whenever you damage a Survivor with a basic-attack, you gain {Tunable.K33P02.Haste%}% {Keyword.Haste} for {Tunable.K33P02.HasteDuration}s.<br><br>While chasing a Survivor, you cannot gain Bloodlust.",
+      "name": "Secret Project",
+      "description": "Whenever a Totem is blessed or cleansed, a random unblocked Generator is blocked for {Tunable.K42P02.BlockDuration}s.<br><br>Whenever 1 or more Generators are blocked, you gain {Keyword.Undetectable} for {Tunable.K42P02.UndetectableDuration}s.",
       "role": "killer",
-      "character": 268435488,
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Wormhole/iconPerks_RapidBrutality"
+      "character": 268435497,
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Poutine/T_UI_iconsPerks_SecretProject"
     },
     {
-      "id": "S41P02",
+      "id": "S30P02",
       "bloodpoints": 100000,
       "shards": 2000,
-      "name": "Strength in Shadows",
-      "description": "While in the Basement:<ul><li>You can heal yourself, but {Tunable.S41P02.SelfHealSpeed%}% slower.</li><li>Whenever you finish healing, you see the Killer's Aura for {Tunable.S41P02.AuraRevealDuration}s.</li></ul>",
+      "name": "Empathic Connection",
+      "description": "You heal other Survivors {Tunable.S30P02.HealingBonus%}% faster.<br><br>Injured Survivors see your Aura.",
       "role": "survivor",
-      "character": 40,
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Applepie/iconsPerks_StrengthInShadows"
+      "character": 29,
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Kepler/iconPerks_empathicConnection"
     },
     {
-      "id": "S44P03",
+      "id": "S33P02",
       "bloodpoints": 100000,
       "shards": 2000,
-      "name": "Moment of Glory",
-      "description": "After you rummage or unlock {Tunable.S44P03.ChestSearchRequired} Chest, while not {Keyword.Broken}, when you become injured, gain {Keyword.Broken}.<br><br>After {Tunable.S44P03.TimeToHeal}s, if you are not downed, you are instantly healed.",
+      "name": "Reassurance",
+      "description": "Once per Hook State, while within {Tunable.S33P02.RadiusDistance}m of a hooked Survivor, use {Input.ActivatableButton2} to stop the sacrifice progress for {Tunable.S33P02.StrugglePauseDuration}s.",
       "role": "survivor",
-      "character": 43,
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Eclair/iconPerks_MomentOfGlory"
+      "character": 32,
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Orion/iconPerks_Reassurance"
     }
   ],
   "images": [
     {
-      "name": "Agitation",
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/iconPerks_agitation"
+      "name": "Coulrophobia",
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Guam/iconPerks_coulrophobia"
     },
     {
-      "name": "Rapid Brutality",
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Wormhole/iconPerks_RapidBrutality"
+      "name": "Secret Project",
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Poutine/T_UI_iconsPerks_SecretProject"
     },
     {
-      "name": "Strength in Shadows",
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Applepie/iconsPerks_StrengthInShadows"
+      "name": "Empathic Connection",
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Kepler/iconPerks_empathicConnection"
     },
     {
-      "name": "Moment of Glory",
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Eclair/iconPerks_MomentOfGlory"
+      "name": "Reassurance",
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Orion/iconPerks_Reassurance"
     }
   ]
 }
