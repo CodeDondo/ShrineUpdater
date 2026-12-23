@@ -1,95 +1,95 @@
 {
-  "fetchedAt": "2026-12-22T13:47:36.562Z",
+  "fetchedAt": "2026-12-23T13:29:21.798Z",
   "sourceTried": [
     "https://dbd.tricky.lol/api/shrine",
     "https://dbd-api.herokuapp.com/shrineofsecrets?pretty=false&branch=live"
   ],
   "sourceUsed": "https://dbd.tricky.lol/api/shrine",
   "data": {
-    "id": 623,
+    "id": 624,
     "perks": [
       {
-        "id": "Coulrophobia",
+        "id": "BoilOver",
         "bloodpoints": 100000,
         "shards": 2000
       },
       {
-        "id": "K42P02",
+        "id": "HexRetribution",
         "bloodpoints": 100000,
         "shards": 2000
       },
       {
-        "id": "S30P02",
+        "id": "K26P03",
         "bloodpoints": 100000,
         "shards": 2000
       },
       {
-        "id": "S33P02",
+        "id": "S25P03",
         "bloodpoints": 100000,
         "shards": 2000
       }
     ],
-    "start": 1797346800,
-    "end": 1797951599
+    "start": 1797951600,
+    "end": 1798556399
   },
   "perksWithImages": [
     {
-      "id": "Coulrophobia",
+      "id": "BoilOver",
       "bloodpoints": 100000,
       "shards": 2000,
-      "name": "Coulrophobia",
-      "description": "Survivors within your Terror Radius:<ul><li>Heal {Tunable.K12P02.HealPenalty%}% slower.</li><li>While healing, basic Skill Checks spin {Tunable.K12P02.SkillCheckSpeedIncrease%}% faster.</li></ul>",
-      "role": "killer",
-      "character": 268435467,
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Guam/iconPerks_coulrophobia"
-    },
-    {
-      "id": "K42P02",
-      "bloodpoints": 100000,
-      "shards": 2000,
-      "name": "Secret Project",
-      "description": "Whenever a Totem is blessed or cleansed, a random unblocked Generator is blocked for {Tunable.K42P02.BlockDuration}s.<br><br>Whenever 1 or more Generators are blocked, you gain {Keyword.Undetectable} for {Tunable.K42P02.UndetectableDuration}s.",
-      "role": "killer",
-      "character": 268435497,
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Poutine/T_UI_iconsPerks_SecretProject"
-    },
-    {
-      "id": "S30P02",
-      "bloodpoints": 100000,
-      "shards": 2000,
-      "name": "Empathic Connection",
-      "description": "You heal other Survivors {Tunable.S30P02.HealingBonus%}% faster.<br><br>Injured Survivors see your Aura.",
+      "name": "Boil Over",
+      "description": "While carried by the Killer:<ul><li>Whenever the Killer falls from at least {Tunable.S13P03.RequiredFallHeight}m, you gain {Tunable.S13P03.FallExtraWiggle%}% of your current wiggle progress.</li><li>Your wiggle is {Tunable.S13P03.WiggleIntensity%}% stronger.</li><li>Within {Tunable.S13P03.HookAuraBlockRange}m, the Killer cannot see Hook Auras.</li></ul>",
       "role": "survivor",
-      "character": 29,
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Kepler/iconPerks_empathicConnection"
+      "character": 10,
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Kate/iconPerks_boilOver"
     },
     {
-      "id": "S33P02",
+      "id": "HexRetribution",
       "bloodpoints": 100000,
       "shards": 2000,
-      "name": "Reassurance",
-      "description": "Once per Hook State, while within {Tunable.S33P02.RadiusDistance}m of a hooked Survivor, use {Input.ActivatableButton2} to stop the sacrifice progress for {Tunable.S33P02.StrugglePauseDuration}s.",
+      "name": "Hex: Retribution",
+      "description": "When the trial starts, a Dull Totem ignites.<br><br>Whenever a Survivor starts blessing or cleansing a Totem, they gain {Keyword.Oblivious} for {Tunable.K19P03.ObliviousDuration}s.<br><br>Whenever a Hex Totem is blessed or cleansed, you see the Auras of all Survivors for {Tunable.K19P03.AuraRevealDuration}s.",
+      "role": "killer",
+      "character": 268435474,
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Ukraine/iconPerks_hexRetribution"
+    },
+    {
+      "id": "K26P03",
+      "bloodpoints": 100000,
+      "shards": 2000,
+      "name": "Hex: Pentimento",
+      "description": "You see the Auras of cleansed Totems, and can rekindle each once.<br><br>Within {Tunable.K26P03.TotemAuraReveaDistance}m, Survivors see the Auras of Rekindled Totems.<br><br>While a Totem is rekindled, Survivors heal and repair {Tunable.K26P03.BaseActionSpeedPenalty%}% slower, plus {Tunable.K26P03.ActionSpeedPenaltyPerTotem%}% for each additional Rekindled Totem.<br><br>When all {Tunable.K26P03.MaxTokens} Totems are rekindled at once, they are blocked.",
+      "role": "killer",
+      "character": 268435481,
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Ion/T_iconPerks_hexPentimento"
+    },
+    {
+      "id": "S25P03",
+      "bloodpoints": 100000,
+      "shards": 2000,
+      "name": "Self-Preservation",
+      "description": "Whenever another Survivor is hooked, you gain {Keyword.Elusive} for {Tunable.S25P03.Duration}s.",
       "role": "survivor",
-      "character": 32,
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Orion/iconPerks_Reassurance"
+      "character": 24,
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Comet/iconPerks_Self-Preservation"
     }
   ],
   "images": [
     {
-      "name": "Coulrophobia",
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Guam/iconPerks_coulrophobia"
+      "name": "Boil Over",
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Kate/iconPerks_boilOver"
     },
     {
-      "name": "Secret Project",
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Poutine/T_UI_iconsPerks_SecretProject"
+      "name": "Hex: Retribution",
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Ukraine/iconPerks_hexRetribution"
     },
     {
-      "name": "Empathic Connection",
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Kepler/iconPerks_empathicConnection"
+      "name": "Hex: Pentimento",
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Ion/T_iconPerks_hexPentimento"
     },
     {
-      "name": "Reassurance",
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Orion/iconPerks_Reassurance"
+      "name": "Self-Preservation",
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Comet/iconPerks_Self-Preservation"
     }
   ]
 }
