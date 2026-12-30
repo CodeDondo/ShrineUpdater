@@ -1,95 +1,95 @@
 {
-  "fetchedAt": "2026-12-29T14:50:11.195Z",
+  "fetchedAt": "2026-12-30T13:57:45.902Z",
   "sourceTried": [
     "https://dbd.tricky.lol/api/shrine",
     "https://dbd-api.herokuapp.com/shrineofsecrets?pretty=false&branch=live"
   ],
   "sourceUsed": "https://dbd.tricky.lol/api/shrine",
   "data": {
-    "id": 624,
+    "id": 625,
     "perks": [
       {
-        "id": "BoilOver",
+        "id": "Distortion",
         "bloodpoints": 100000,
         "shards": 2000
       },
       {
-        "id": "HexRetribution",
+        "id": "K41P03",
         "bloodpoints": 100000,
         "shards": 2000
       },
       {
-        "id": "K26P03",
+        "id": "S48P02",
         "bloodpoints": 100000,
         "shards": 2000
       },
       {
-        "id": "S25P03",
+        "id": "Surge",
         "bloodpoints": 100000,
         "shards": 2000
       }
     ],
-    "start": 1797951600,
-    "end": 1798556399
+    "start": 1798556400,
+    "end": 1799161199
   },
   "perksWithImages": [
     {
-      "id": "BoilOver",
+      "id": "Distortion",
       "bloodpoints": 100000,
       "shards": 2000,
-      "name": "Boil Over",
-      "description": "While carried by the Killer:<ul><li>Whenever the Killer falls from at least {Tunable.S13P03.RequiredFallHeight}m, you gain {Tunable.S13P03.FallExtraWiggle%}% of your current wiggle progress.</li><li>Your wiggle is {Tunable.S13P03.WiggleIntensity%}% stronger.</li><li>Within {Tunable.S13P03.HookAuraBlockRange}m, the Killer cannot see Hook Auras.</li></ul>",
+      "name": "Distortion",
+      "description": "When the trial starts, and after being chased for {Tunable.S15P03.RegainTokenDuration}s, you earn {Tunable.S15P03.TokensRegained} Token, up to {Tunable.S15P03.MaxTokens}.<br><br>While not downed, whenever the Killer attempts to see your Aura, spend {Tunable.S15P03.StartingTokenAmount} Token. Then, for the next {Tunable.S15P03.HiddenDuration}s:<ul><li>The Killer cannot see your Aura.</li><li>You leave no Scratch Marks.</li></ul>",
       "role": "survivor",
-      "character": 10,
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Kate/iconPerks_boilOver"
+      "character": 14,
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Kenya/iconPerks_distortion"
     },
     {
-      "id": "HexRetribution",
+      "id": "K41P03",
       "bloodpoints": 100000,
       "shards": 2000,
-      "name": "Hex: Retribution",
-      "description": "When the trial starts, a Dull Totem ignites.<br><br>Whenever a Survivor starts blessing or cleansing a Totem, they gain {Keyword.Oblivious} for {Tunable.K19P03.ObliviousDuration}s.<br><br>Whenever a Hex Totem is blessed or cleansed, you see the Auras of all Survivors for {Tunable.K19P03.AuraRevealDuration}s.",
+      "name": "Hex: Overture of Doom",
+      "description": "When the trial starts, a Dull Totem ignites and hexes the farthest Generator from it.<br><br>After a Survivor repairs the hexed Generator for {Tunable.K41P03.RequiredTime} seconds:<ul><li>You gain {Keyword.Undetectable} for {Tunable.K41P03.TerrorRadiusDisplacementDuration}s.</li><li>For that time, your Terror Radius is set to that Generator.</li></ul><br><br>When the hexed Generator is repaired, the next farthest Generator is hexed.",
       "role": "killer",
-      "character": 268435474,
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Ukraine/iconPerks_hexRetribution"
+      "character": 268435496,
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Maple/T_UI_iconPerks_HexOvertureOfDoom"
     },
     {
-      "id": "K26P03",
+      "id": "S48P02",
       "bloodpoints": 100000,
       "shards": 2000,
-      "name": "Hex: Pentimento",
-      "description": "You see the Auras of cleansed Totems, and can rekindle each once.<br><br>Within {Tunable.K26P03.TotemAuraReveaDistance}m, Survivors see the Auras of Rekindled Totems.<br><br>While a Totem is rekindled, Survivors heal and repair {Tunable.K26P03.BaseActionSpeedPenalty%}% slower, plus {Tunable.K26P03.ActionSpeedPenaltyPerTotem%}% for each additional Rekindled Totem.<br><br>When all {Tunable.K26P03.MaxTokens} Totems are rekindled at once, they are blocked.",
-      "role": "killer",
-      "character": 268435481,
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Ion/T_iconPerks_hexPentimento"
-    },
-    {
-      "id": "S25P03",
-      "bloodpoints": 100000,
-      "shards": 2000,
-      "name": "Self-Preservation",
-      "description": "Whenever another Survivor is hooked, you gain {Keyword.Elusive} for {Tunable.S25P03.Duration}s.",
+      "name": "Last Stand",
+      "description": "After hiding for {Tunable.S48P02.ActivationTime}s within the Killer's Terror Radius, when you fast-vault, once per trial, stun the Killer for {Tunable.S48P02.StunDuration}s if they are within {Tunable.S48P02.StunRange}m.",
       "role": "survivor",
-      "character": 24,
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Comet/iconPerks_Self-Preservation"
+      "character": 47,
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Lasagna/T_UI_iconPerks_LastStand"
+    },
+    {
+      "id": "Surge",
+      "bloodpoints": 100000,
+      "shards": 2000,
+      "name": "Surge",
+      "description": "Whenever you down a Survivor with a basic-attack, Generators within {Tunable.K17P01.AffectedDistance}m:<ul><li>Explode, lose {Tunable.K17P01.Regression%}% progress and start regressing.</li><li>Survivor repairing them scream.</li></ul>",
+      "role": "killer",
+      "character": 268435472,
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Qatar/iconPerks_surge"
     }
   ],
   "images": [
     {
-      "name": "Boil Over",
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Kate/iconPerks_boilOver"
+      "name": "Distortion",
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Kenya/iconPerks_distortion"
     },
     {
-      "name": "Hex: Retribution",
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Ukraine/iconPerks_hexRetribution"
+      "name": "Hex: Overture of Doom",
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Maple/T_UI_iconPerks_HexOvertureOfDoom"
     },
     {
-      "name": "Hex: Pentimento",
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Ion/T_iconPerks_hexPentimento"
+      "name": "Last Stand",
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Lasagna/T_UI_iconPerks_LastStand"
     },
     {
-      "name": "Self-Preservation",
-      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Comet/iconPerks_Self-Preservation"
+      "name": "Surge",
+      "image": "https://dbd.tricky.lol/Game/UI/UMGAssets/Icons/Perks/Qatar/iconPerks_surge"
     }
   ]
 }
